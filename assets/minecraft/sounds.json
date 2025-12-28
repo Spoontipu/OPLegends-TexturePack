@@ -1,0 +1,127 @@
+{
+  "custom.roll_sound": {
+    "sounds": ["drops/rolling"]
+  },
+  "custom.drop_common": {
+    "sounds": ["drops/common"]
+  },
+  "custom.drop_epic": {
+    "sounds": ["drops/epic"]
+  },
+  "custom.drop_mythic": {
+    "sounds": ["drops/mythic"]
+  },
+  "custom.drop_rare": {
+    "sounds": ["drops/rare"]
+  },
+  "custom.crate_key": {
+    "sounds": ["crate/key"]
+  },
+  "custom.crate_open": {
+    "sounds": ["crate/open"]
+  },
+  "custom.crate_scroll": {
+    "sounds": ["crate/scroll"]
+  },
+  "custom.crate_reward": {
+    "sounds": ["crate/reward"]
+  },
+  "custom.relic_open": {
+    "sounds": ["relic/open"]
+  },
+  "custom.summary": {
+    "sounds": ["summary/notification"]
+  },
+  "custom.gg_wave": {
+    "sounds": ["ui/gg_wave"]
+  },
+  "custom.ui_click": {
+    "sounds": ["ui/ui_click"]
+  },
+  "custom.ui_click_short": {
+    "sounds": ["ui/ui_click_short"]
+  },
+  "custom.countdown_tick": {
+    "sounds": ["ui/countdown_tick"]
+  },
+  "custom.countdown_tick_alt": {
+    "sounds": ["ui/countdown_tick_alt"]
+  },
+  "custom.countdown_start": {
+    "sounds": ["ui/countdown_start"]
+  },
+  "custom.countdown_start_alt": {
+    "sounds": ["ui/countdown_start_alt"]
+  },
+  "dungeons.complete": {
+    "sounds": ["dungeons/complete"]
+  },
+  "dungeons.enter": {
+    "sounds": ["dungeons/enter"]
+  },
+  "custom.unlock_perk": {
+    "sounds": ["ui/unlock_perk"]
+  },
+  "custom.ascend": {
+    "sounds": ["ui/ascend"]
+  },
+  "custom.achievement_unlock": {
+    "sounds": [
+      "ui/achievement_unlock"
+    ]
+  },
+  "custom.phone.effect_tick": {
+    "sounds": [
+      "phone/effect_tick"
+    ]
+  },
+  "custom.phone.lock": {
+    "sounds": [
+      "phone/lock"
+    ]
+  },
+  "custom.phone.message": {
+    "sounds": [
+      "phone/message"
+    ]
+  },
+  "custom.phone.notification": {
+    "sounds": [
+      "phone/notification"
+    ]
+  },
+  "custom.phone.reminder": {
+    "sounds": [
+      "phone/reminder"
+    ]
+  },
+  "custom.phone.rooster": {
+    "sounds": [
+      "phone/rooster"
+    ]
+  },
+  "custom.phone.unlock": {
+    "sounds": [
+      "phone/unlock"
+    ]
+  },
+  "custom.worldcase.open": {
+    "sounds": ["case/worldcase_open"]
+  },
+  "custom.worldcase.tick": {
+    "sounds": ["case/worldcase_tick"]
+  },
+  "custom.worldcase.number": {
+    "sounds": ["case/worldcase_number"]
+  },
+  "custom.worldcase.countdown": {
+    "sounds": ["case/worldcase_countdown"]
+  },
+  "reindeer_prance": {
+    "sounds": ["cosmetics/join/reindeer_prance"]
+  },
+  "binxs_call": {
+    "sounds": ["cosmetics/join/binxs_call"]
+  }
+
+}
